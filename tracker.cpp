@@ -6,14 +6,21 @@
 // where every C++ program enters can only be one 
 int main() {
 
-// creates variable int earned assigned to 17 
-int earned = 17;
-int possible = 20;
+// creates variable int earned assigned to nothing 
+int earned;
+int possible;
+
+// prompts for the points and earned 
+std::cout << "enter earned points: ";
+std::cin >> earned;
+std::cout << "enter possible points: ";
+std::cin >> possible;
+
 
 // creates variable string assigned to linear alegebra  
 std::string className = "Linear Algebra";
 // to make double cast first variable so they both do double division  
-double result = static_cast<double> (earned) / possible;
+double result = (static_cast<double> (earned) / possible ) * 100;
 // print the name with the result
 std::cout << className << " " << result << std::endl;
 
